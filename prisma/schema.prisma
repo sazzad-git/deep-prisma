@@ -30,6 +30,7 @@ model User {
   id        Int      @id @default(autoincrement())
   user_name String   @unique
   email     String
+  age       Int  @default(0)
   role      UserRole @default(user)
   profile   Profile? // one-to-one relation
   posts     Post[] // one-to-many relation
